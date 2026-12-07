@@ -1,0 +1,35 @@
+API starten:
+Im Terminal
+
+In den richtigen Ordner (ggf. Unterordner) wechseln! Z. B.:
+
+cd ..\FastAPI\FastAPI-hello\
+
+uvicorn main:app --reload
+(Reload sorgt für automatischen Neustart bei Codeänderungen - gut zur Entwicklung)
+
+Im Browser öffnen:
+
+API:
+http://127.0.0.1:8000
+
+Swagger-UI:
+http://127.0.0.1:8000/docs
+
+ReDoc-Dokumentation:
+http://127.0.0.1:8000/redoc
+
+Wird automatisch von FastAPI generiert.
+
+Manueller Test im Browser:
+http://127.0.0.1:8000/hello/Wolf
+
+Test zum Update der API:
+In main.py die vorletzte Zeile ändern:
+alt: async def say_hello(name: str):
+neu: async def say_hello(name: int):
+
+Dann testen
+http://127.0.0.1:8000/hello/Wolf
+
+sowie Dokumentation erneut aufrufen.
