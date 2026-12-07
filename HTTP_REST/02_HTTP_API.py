@@ -49,4 +49,4 @@ daten = response.json()
 
 # Gezielt auf einzelne Elemente zugreifen
 
-print(daten["display_name"])
+print(daten[0]["display_name"])
